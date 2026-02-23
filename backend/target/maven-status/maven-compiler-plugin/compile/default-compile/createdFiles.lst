@@ -1,0 +1,11 @@
+com\qingyunti\controller\AuthController.class
+com\qingyunti\config\SecurityConfig.class
+com\qingyunti\mapper\SysRoleMapper.class
+com\qingyunti\HomeworkMSApplication.class
+com\qingyunti\service\impl\SysUserServiceImpl.class
+com\qingyunti\service\SysUserService.class
+com\qingyunti\entity\SysRole.class
+com\qingyunti\entity\SysUserRole.class
+com\qingyunti\entity\SysUser.class
+com\qingyunti\mapper\SysUserRoleMapper.class
+com\qingyunti\mapper\SysUserMapper.class

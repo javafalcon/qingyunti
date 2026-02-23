@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+"http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.qingyunti.mapper.SysUserRoleMapper">
+    
+    <!-- 插入用户角色关联 -->
+    <insert id="insert" parameterType="com.qingyunti.entity.SysUserRole" useGeneratedKeys="true" keyProperty="id">
+        INSERT INTO sys_user_role (user_id, role_id, created_at)
+        VALUES (#{userId}, #{roleId}, #{createdAt})
+    </insert>
+    
+    <!-- 根据用户ID查询角色ID列表 -->
+    <select id="selectRoleIdsByUserId" parameterType="java.lang.Long" resultType="java.lang.Long">
+        SELECT role_id FROM sys_user_role WHERE user_id = #{userId}
+    </select>
+    
+    <!-- 根据用户ID删除用户角色关联 -->
+    <delete id="deleteByUserId" parameterType="java.lang.Long">
+        DELETE FROM sys_user_role WHERE user_id = #{userId}
+    </delete>
+    
+</mapper>
